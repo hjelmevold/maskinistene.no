@@ -1,0 +1,29 @@
+From thomas@maskinistene.no Wed Aug  1 21:10:54 2007
+Date: Wed, 1 Aug 2007 21:10:53 +0200 (CEST)
+From: Thomas Gramstad <thomas@maskinistene.no>
+To: efn-listen@ifi.uio.no
+Cc: Olav Andreas Marschall <olav.andreas@maskinistene.no>
+Subject: Maskinistene.no
+
+Maskinistene er et nettverk og en bevegelse som går inn for
+automatisering av alt arbeid som er kjedelig, slitsomt eller
+farlig, for å åpne mer plass for det skapende og lekende
+mennesket. Maskinistene ble startet av Olav Andreas Marschall,
+Terje Reite og Thomas Gramstad.
+
+Nettstedet maskinistene.no er helt i oppstartsfasen. Målet er å
+bygge opp en samling av artikler, tematiske lenkesamlinger og en
+nyhetstjeneste med aktuelle foredrag og arrangementer (se under
+Aktuelt).
+
+Eksempler på temaer: nanoteknologi, overflodsøkonomi, bøker om
+menneskesyn, skaperevnen og dens utvikling (eksempler: Det musiske
+mennesket; Homo ludens; Flow experience), futurisme før og nå,
+teknopolitiske bevegelser (teknokratene; nanososialistene),
+science fiction-utopier (Star Trek; The Culture) m.m.
+
+Maskinistene.no er åpent for bidrag fra alle som registrerer seg
+(Mediawiki), du er hermed invitert.
+
+Thomas Gramstad
+thomas@maskinistene.no
